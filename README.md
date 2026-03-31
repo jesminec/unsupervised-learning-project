@@ -7,7 +7,7 @@
 ## 📁 Project Structure
 
 ```
-unsupervised-learning-project/
+car-clustering-vehicle-classification/
 │
 ├── unsupervised_learning_project.ipynb   # Main Jupyter Notebook
 ├── unsupervised_learning_project.html    # HTML export of the notebook
